@@ -1,0 +1,8 @@
+{
+  "name": "شوارع الانتقام | Vice Pixel",
+  "description": "لعبة منصات ثنائية الأبعاد بفن البيكسل بنسبة 16:9 تجمع بين أسلوب سوبر ماريو وقصة عصابات GTA، مع فتح سلاح أو مهارة جديدة في كل مرحلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
